@@ -7,6 +7,7 @@ import engine
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+
 HURDLE_IRR = 15.0       
 
 def fmt_usd(v):
